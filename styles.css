@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000;
+  overflow: hidden;
+  width: 100vw;
+  height: 100vh;
+}
+
+#container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+#ball {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #a8d8ff, #1a6fcf 40%, #003d8f 75%, #001a40);
+  box-shadow:
+    0 0 20px rgba(30, 120, 255, 0.6),
+    inset -6px -6px 12px rgba(0, 0, 80, 0.5),
+    inset 4px 4px 8px rgba(180, 220, 255, 0.4);
+}
